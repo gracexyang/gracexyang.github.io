@@ -66,7 +66,7 @@ layout: null
     </li>
     <li>
         <span class="date-right">2024 – Present</span>
-        <span class="role-title">Founder &amp; Principal Investigator</span>, Computational Lab of Digital Geopolitics (CLDG), Berlin.
+        <span class="role-title">Founder &amp; Principal Investigator</span>, Computational Lab of Digital Politics (CLDP), Berlin.
     </li>
     <li>
         <span class="date-right">2021 – Present</span>
