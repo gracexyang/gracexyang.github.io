@@ -51,9 +51,6 @@ layout: null
 </div>
 
 <h1>Talks & Presentations</h1>
-<div class="intro">
-    I actively engage in academic conferences, research retreats, and public lectures to present findings on global cyber governance. I am open to invitations for guest lectures and panel discussions on digital sovereignty, Sino-Russian alignment, and computational text-as-data methods.
-</div>
 
 <h2>Invited Lectures</h2>
 
