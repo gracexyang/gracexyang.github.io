@@ -50,9 +50,6 @@ layout: null
 </div>
 
 <h1>Research</h1>
-<div class="intro">
-    My research integrates <strong>International Relations theory</strong> with <strong>Computational Social Science</strong> to investigate the contestation of digital norms and the evolving logics of global cyber governance.
-</div>
 
 <h2>Ongoing Research</h2>
 
