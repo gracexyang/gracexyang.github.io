@@ -93,7 +93,7 @@ layout: null
     </li>
     <li>
         <span class="date-right">2009 – 2014</span>
-        <span class="role-title">International Affairs Curator &amp; Digital Editor</span>, <em>China Foundation for International Studies (CFIS) &amp; Sohu.com</em>, Beijing.
+        <span class="role-title">International Affairs Curator &amp; Digital Editor</span>, <em>China Foundation for International Studies (CFIS), World Affairs Press &amp; Sohu.com</em>, Beijing.
         <span class="exp-desc">Curated international affairs analysis and global governance coverage for a national policy research foundation and major digital news portal.</span>
     </li>
 </ul>
