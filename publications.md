@@ -60,35 +60,26 @@ layout: null
         <span class="status-tag">Published</span>
         <strong>Yang, G. X.</strong> (2026). "Foundational vs. Functional: Competing Logics of Digital Sovereignty in China and European Union." in <span class="venue">International Affairs</span>. Oxford University Press. 
         <a class="pub-link" href="https://academic.oup.com/ia/article/102/6/2149/9015871" target="_blank" rel="noopener">[Full Text]</a>
-        <a class="brief-link" href="briefs/foundational-vs-functional-digital-sovereignty.html">[Research Brief]</a>
-        <a class="brief-link" href="briefs/foundational-vs-functional-digital-sovereignty-zh.html">[中文简报]</a>
     </li>
     <li class="pub-item">
         <span class="status-tag">Published</span>
         <strong>Yang, G. X.</strong> (2026). "Geopolitics, Knowledge Production, and the Chilling Effect." In <span class="venue">Legal and Ethical Issues of Chilling Effect</span>. Springer Nature Switzerland. 
         <a class="pub-link" href="https://drive.google.com/file/d/1Uk_Q2bMm_xWov8t7Gk0BsK8cO0NNiR_I/view?usp=drive_link" target="_blank" rel="noopener">[Full Text]</a>
-        <a class="brief-link" href="briefs/chilling-effect-russia-ukraine.html">[Research Brief]</a>
     </li>
     <li class="pub-item">
         <span class="status-tag">Published</span>
         <strong>Yang, G. X.</strong> (2025). "The Openness Paradox: Open-source AI and China's Quest for Cyber Sovereignty." <span class="venue">Dialogues on Digital Society</span>. 
         <a class="pub-link" href="https://journals.sagepub.com/doi/epub/10.1177/29768640251376497" target="_blank" rel="noopener">[Full Text]</a>
-        <a class="brief-link" href="briefs/open-source-ai-cyber-sovereignty.html">[Research Brief]</a>
-        <a class="brief-link" href="briefs/open-source-ai-cyber-sovereignty-zh.html">[中文简报]</a>
     </li>
     <li class="pub-item">
         <span class="status-tag">Published</span>
         <strong>Yang, G. X.</strong> (2025). "Sino-Russian Cybersecurity Cooperation in a Multipolar World Order." In <span class="venue">Routledge Handbook of China's Belt and Road Initiative in Eurasia</span>. Routledge. 
         <a class="pub-link" href="https://drive.google.com/file/d/1-CB2tLSXgwcALd-Wv9nHPUz_TvcWgSa2/view?usp=drive_link" target="_blank" rel="noopener">[Full Text]</a>
-        <a class="brief-link" href="briefs/sino-russian-digital-silk-road.html">[Research Brief]</a>
-        <a class="brief-link" href="briefs/sino-russian-digital-silk-road-zh.html">[中文简报]</a>
     </li>
     <li class="pub-item">
         <span class="status-tag">Published</span>
         <strong>Yang, G. X.</strong> (2024). "World Internet Conference and China’s Promotion of Cyber Sovereignty." <span class="venue">ELTE Law Journal</span>. 
         <a class="pub-link" href="https://ojs.elte.hu/eltelj/article/view/9896/8247" target="_blank" rel="noopener">[Full Text]</a>
-        <a class="brief-link" href="briefs/world-internet-conference-cyber-sovereignty.html">[Research Brief]</a>
-        <a class="brief-link" href="briefs/world-internet-conference-cyber-sovereignty-zh.html">[中文简报]</a>
     </li>
 </ul>
 
