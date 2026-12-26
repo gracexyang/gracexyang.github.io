@@ -106,7 +106,7 @@ layout: null
     </div>
     <span class="project-meta">Funded by: China Clean Development Mechanism Fund (CCDMF)</span>
     <div class="project-desc">
-        Policy-oriented research conducted for the <strong>Ministry of Finance of China</strong>, focusing on the cooperation of climate financing among major emerging economies.
+        Policy-oriented research conducted for the <strong>Ministry of Finance of China</strong>, focusing on the cooperation of climate financing among major emerging economies (China, India, Brazil, and South Africa).
     </div>
 </div>
 
