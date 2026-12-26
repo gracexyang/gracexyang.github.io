@@ -60,7 +60,7 @@ layout: null
     </div>
     <span class="project-meta">Ph.D. Dissertation | Freie Universität Berlin</span>
     <div class="project-desc">
-        An investigation into the strategic alignment between China and Russia in global cyber governance. Utilizing text-as-data methods to track the evolution of norm entrepreneurship and analyze how non-Western powers coordinate to reshape the digital order.
+        An investigation into the strategic alignment between China and Russia in global cyber governance. Utilizing qualitative and quantitative methods to track the evolution of norm entrepreneurship and analyze how revisionist powers coordinate to reshape global digital order.
     </div>
     <ul class="output-list">
         <li><span class="status-tag">Published</span> Book Chapter: "Geopolitics, Knowledge Production, and the Chilling Effect" (<span class="venue">Legal and Ethical Issues of Chilling Effect</span>, Springer International Publishing, 2026).</li>
