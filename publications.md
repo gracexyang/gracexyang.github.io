@@ -69,17 +69,17 @@ layout: null
     <li class="pub-item">
         <span class="status-tag">Published</span>
         <strong>Yang, G. X.</strong> (2025). "The Openness Paradox: Open-source AI and China's Quest for Cyber Sovereignty." <span class="venue">Dialogues on Digital Society</span>. 
-        <a class="pub-link" href="https://journals.sagepub.com/doi/epub/10.1177/29768640251376497" target="_blank" rel="noopener">[Full Text]</a>
+        <a class="pub-link" href="https://gracexyang.github.io/Yang-2025-the-openness-paradox-open-source-ai.pdf" target="_blank" rel="noopener">[Full Text]</a>
     </li>
     <li class="pub-item">
         <span class="status-tag">Published</span>
         <strong>Yang, G. X.</strong> (2025). "Sino-Russian Cybersecurity Cooperation in a Multipolar World Order." In <span class="venue">Routledge Handbook of China's Belt and Road Initiative in Eurasia</span>. Routledge. 
-        <a class="pub-link" href="https://drive.google.com/file/d/1-CB2tLSXgwcALd-Wv9nHPUz_TvcWgSa2/view?usp=drive_link" target="_blank" rel="noopener">[Full Text]</a>
+        <a class="pub-link" href="https://gracexyang.github.io/Yang-2025-sino-russian-cybersecurity-cooperation.pdf" target="_blank" rel="noopener">[Full Text]</a>
     </li>
     <li class="pub-item">
         <span class="status-tag">Published</span>
         <strong>Yang, G. X.</strong> (2024). "World Internet Conference and China’s Promotion of Cyber Sovereignty." <span class="venue">ELTE Law Journal</span>. 
-        <a class="pub-link" href="https://ojs.elte.hu/eltelj/article/view/9896/8247" target="_blank" rel="noopener">[Full Text]</a>
+        <a class="pub-link" href="https://gracexyang.github.io/Yang-2024-world-internet-conference-self-archive.pdf" target="_blank" rel="noopener">[Full Text]</a>
     </li>
 </ul>
 
