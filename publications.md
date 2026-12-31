@@ -59,7 +59,7 @@ layout: null
     <li class="pub-item">
         <span class="status-tag">Published</span>
         <strong>Yang, G. X.</strong> (2026). "Foundational vs. Functional: Competing Logics of Digital Sovereignty in China and European Union." in <span class="venue">International Affairs</span>. Oxford University Press. 
-        <a class="pub-link" href="https://academic.oup.com/ia/article/102/6/2149/9015871" target="_blank" rel="noopener">[Full Text]</a>
+        <a class="pub-link" href="[https://gracexyang.github.io/Yang-2026-foundational-vs-functional-digital-sovereignty-self-archived.pdf" target="_blank" rel="noopener">[Full Text]</a>
     </li>
     <li class="pub-item">
         <span class="status-tag">Published</span>
